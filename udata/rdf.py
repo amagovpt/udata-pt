@@ -137,8 +137,6 @@ HVD_CATEGORY_STATISTICS = "http://data.europa.eu/bna/c_e1da4e07"
 #     HVD_CATEGORY_EARTH_OBSERVATION: "Observação da Terra e do ambiente",
 #     HVD_CATEGORY_STATISTICS: "Estatísticas",
 # }
-
-
 # Map High Value Datasets URIs to keyword categories
 EU_HVD_CATEGORIES = {
     # =========================================================
@@ -269,11 +267,6 @@ EU_HVD_CATEGORIES = {
     "http://data.europa.eu/bna/c_f6886b00": "Restrições por motivo de cheia ou presença de gelo",
     "http://data.europa.eu/bna/c_bc8941d9": "Construção nas margens",
 }
-
-
-
-
-
 HVD_LEGISLATION = "http://data.europa.eu/eli/reg_impl/2023/138/oj"
 
 # Alternative spellings a dataset may legitimately carry for the same category. Recognised
