@@ -148,7 +148,6 @@ EU_HVD_CATEGORIES = {
     HVD_CATEGORY_MOBILITY: "Mobilidade",
     HVD_CATEGORY_EARTH_OBSERVATION: "Observação da Terra e do ambiente",
     HVD_CATEGORY_STATISTICS: "Estatísticas",
-
     # =========================================================
     # NT1 - Observação da Terra e do ambiente
     # =========================================================
@@ -179,13 +178,11 @@ EU_HVD_CATEGORIES = {
     "http://data.europa.eu/bna/c_e4358335": "Ruído",
     "http://data.europa.eu/bna/c_315692ad": "Altitude",
     "http://data.europa.eu/bna/c_83aa10a6": "Sítios protegidos",
-
     # =========================================================
     # NT1 - Mobilidade
     # =========================================================
     "http://data.europa.eu/bna/c_b151a0ba": "Conjuntos de dados sobre as vias navegáveis interiores",
     "http://data.europa.eu/bna/c_4b74ea13": "Redes de transporte",
-
     # =========================================================
     # NT1 - Estatísticas
     # =========================================================
@@ -211,7 +208,6 @@ EU_HVD_CATEGORIES = {
     "http://data.europa.eu/bna/c_fd4e881c": "Desemprego",
     "http://data.europa.eu/bna/c_59627af3": "Contas nacionais – principais indicadores sobre as famílias",
     "http://data.europa.eu/bna/c_4acb6bf3": "Mortalidade",
-
     # =========================================================
     # NT1 - Geoespaciais
     # =========================================================
@@ -222,7 +218,6 @@ EU_HVD_CATEGORIES = {
     "http://data.europa.eu/bna/c_60182062": "Edifícios",
     "http://data.europa.eu/bna/c_fbd2fc3f": "Parcelas de referência",
     "http://data.europa.eu/bna/c_6a3f6896": "Parcelas cadastrais",
-
     # =========================================================
     # NT1 - Meteorológicas
     # =========================================================
@@ -231,13 +226,11 @@ EU_HVD_CATEGORIES = {
     "http://data.europa.eu/bna/c_3af3368c": "Dados de observações medidos por estações meteorológicas",
     "http://data.europa.eu/bna/c_13e3cf16": "Dados do modelo de previsão meteorológica numérica",
     "http://data.europa.eu/bna/c_36807466": "Dados climáticos: observações validadas",
-
     # =========================================================
     # NT1 - Empresas e propriedade de empresas
     # =========================================================
     "http://data.europa.eu/bna/c_56a1bf47": "Informações de base sobre as empresas: principais atributos",
     "http://data.europa.eu/bna/c_8f0fac04": "Documentos e contas das empresas",
-
     # =========================================================
     # NT2 - Mobilidade / Vias navegáveis interiores
     # =========================================================
@@ -265,7 +258,7 @@ EU_HVD_CATEGORIES = {
     "http://data.europa.eu/bna/c_3e8e3bf7": "Localização e características dos portos e dos terminais de transbordo",
     "http://data.europa.eu/bna/c_593bc53d": "Alteração a curto prazo das ajudas à navegação",
     "http://data.europa.eu/bna/c_f6886b00": "Restrições por motivo de cheia ou presença de gelo",
-    "http://data.europa.eu/bna/c_bc8941d9": "Construção nas margens"
+    "http://data.europa.eu/bna/c_bc8941d9": "Construção nas margens",
 }
 HVD_LEGISLATION = "http://data.europa.eu/eli/reg_impl/2023/138/oj"
 
