@@ -128,15 +128,152 @@ HVD_CATEGORY_MOBILITY = "http://data.europa.eu/bna/c_b79e35eb"
 HVD_CATEGORY_EARTH_OBSERVATION = "http://data.europa.eu/bna/c_dd313021"
 HVD_CATEGORY_STATISTICS = "http://data.europa.eu/bna/c_e1da4e07"
 
+# # Map High Value Datasets URIs to keyword categories
+# EU_HVD_CATEGORIES = {
+#     HVD_CATEGORY_METEOROLOGICAL: "Meteorológicas",
+#     HVD_CATEGORY_COMPANIES: "Empresas e propriedade de empresas",
+#     HVD_CATEGORY_GEOSPATIAL: "Geoespaciais",
+#     HVD_CATEGORY_MOBILITY: "Mobilidade",
+#     HVD_CATEGORY_EARTH_OBSERVATION: "Observação da Terra e do ambiente",
+#     HVD_CATEGORY_STATISTICS: "Estatísticas",
+# }
+
+
 # Map High Value Datasets URIs to keyword categories
 EU_HVD_CATEGORIES = {
+    # =========================================================
+    # NT - Categorias temáticas
+    # =========================================================
     HVD_CATEGORY_METEOROLOGICAL: "Meteorológicas",
     HVD_CATEGORY_COMPANIES: "Empresas e propriedade de empresas",
     HVD_CATEGORY_GEOSPATIAL: "Geoespaciais",
     HVD_CATEGORY_MOBILITY: "Mobilidade",
     HVD_CATEGORY_EARTH_OBSERVATION: "Observação da Terra e do ambiente",
     HVD_CATEGORY_STATISTICS: "Estatísticas",
+
+    # =========================================================
+    # NT1 - Observação da Terra e do ambiente
+    # =========================================================
+    "http://data.europa.eu/bna/c_f399050e": "Regiões marinhas",
+    "http://data.europa.eu/bna/c_63b37dd4": "Ar",
+    "http://data.europa.eu/bna/c_793164b6": "Distribuição das espécies",
+    "http://data.europa.eu/bna/c_b7de66cd": "Recursos energéticos",
+    "http://data.europa.eu/bna/c_b7f6a4f3": "Preservação da natureza e biodiversidade",
+    "http://data.europa.eu/bna/c_38933a65": "Resíduos",
+    "http://data.europa.eu/bna/c_af646f5b": "Zonas de gestão/restrição/regulamentação e unidades de reporte",
+    "http://data.europa.eu/bna/c_b40e6d46": "Características oceanográficas",
+    "http://data.europa.eu/bna/c_59e64dd4": "Clima",
+    "http://data.europa.eu/bna/c_59c93ba5": "Instalações industriais e de produção",
+    "http://data.europa.eu/bna/c_4ba9548e": "Emissões",
+    "http://data.europa.eu/bna/c_4d63300b": "Legislação horizontal",
+    "http://data.europa.eu/bna/c_7b8fbb64": "Instalações de monitorização do ambiente",
+    "http://data.europa.eu/bna/c_ad9ae929": "Uso do solo",
+    "http://data.europa.eu/bna/c_4dd389c5": "Recursos minerais",
+    "http://data.europa.eu/bna/c_c873f344": "Regiões biogeográficas",
+    "http://data.europa.eu/bna/c_e3f55603": "Geologia",
+    "http://data.europa.eu/bna/c_43f88346": "Água",
+    "http://data.europa.eu/bna/c_06b1eec4": "Hidrografia",
+    "http://data.europa.eu/bna/c_87a129d9": "Solo",
+    "http://data.europa.eu/bna/c_63be22bd": "Zonas de risco natural",
+    "http://data.europa.eu/bna/c_b21e1296": "Ocupação do solo",
+    "http://data.europa.eu/bna/c_91185a85": "Ortoimagens",
+    "http://data.europa.eu/bna/c_c3919aec": "Habitats e biótopos",
+    "http://data.europa.eu/bna/c_e4358335": "Ruído",
+    "http://data.europa.eu/bna/c_315692ad": "Altitude",
+    "http://data.europa.eu/bna/c_83aa10a6": "Sítios protegidos",
+
+    # =========================================================
+    # NT1 - Mobilidade
+    # =========================================================
+    "http://data.europa.eu/bna/c_b151a0ba": "Conjuntos de dados sobre as vias navegáveis interiores",
+    "http://data.europa.eu/bna/c_4b74ea13": "Redes de transporte",
+
+    # =========================================================
+    # NT1 - Estatísticas
+    # =========================================================
+    "http://data.europa.eu/bna/c_2aed31f9": "Desagregações do índice de preços da produção industrial, por atividade",
+    "http://data.europa.eu/bna/c_a8b937c4": "Desigualdade",
+    "http://data.europa.eu/bna/c_23385471": "Mão de obra potencial",
+    "http://data.europa.eu/bna/c_a3767648": "Fluxos turísticos na Europa",
+    "http://data.europa.eu/bna/c_424bb0b4": "Despesas correntes com cuidados de saúde",
+    "http://data.europa.eu/bna/c_f2b50efd": "População",
+    "http://data.europa.eu/bna/c_a2c6dcd8": "Emprego",
+    "http://data.europa.eu/bna/c_95da87c7": "Contas nacionais – principais indicadores sobre as sociedades",
+    "http://data.europa.eu/bna/c_34abf8c1": "Produção industrial",
+    "http://data.europa.eu/bna/c_a49ec591": "Volume de vendas, por atividade",
+    "http://data.europa.eu/bna/c_dd8f4797": "Dívida bruta consolidada das administrações públicas",
+    "http://data.europa.eu/bna/c_6a7250c1": "Fecundidade",
+    "http://data.europa.eu/bna/c_20cd11bb": "Estatísticas sobre o comércio internacional de bens da UE – desagregações das exportações e importações simultaneamente por parceiro, produto e fluxo",
+    "http://data.europa.eu/bna/c_04bf94a3": "Pobreza",
+    "http://data.europa.eu/bna/c_4ac557e7": "Despesas e receitas das administrações públicas",
+    "http://data.europa.eu/bna/c_b72b721f": "Contas nacionais – principais agregados do PIB",
+    "http://data.europa.eu/bna/c_317b9493": "População, fecundidade, mortalidade",
+    "http://data.europa.eu/bna/c_c0022235": "Índices harmonizados de preços no consumidor",
+    "http://data.europa.eu/bna/c_92874eb2": "Contas e estatísticas ambientais",
+    "http://data.europa.eu/bna/c_fd4e881c": "Desemprego",
+    "http://data.europa.eu/bna/c_59627af3": "Contas nacionais – principais indicadores sobre as famílias",
+    "http://data.europa.eu/bna/c_4acb6bf3": "Mortalidade",
+
+    # =========================================================
+    # NT1 - Geoespaciais
+    # =========================================================
+    "http://data.europa.eu/bna/c_9427236f": "Unidades administrativas",
+    "http://data.europa.eu/bna/c_6c2bb82d": "Toponímia",
+    "http://data.europa.eu/bna/c_642643e6": "Parcelas agrícolas",
+    "http://data.europa.eu/bna/c_c3de25e4": "Endereços",
+    "http://data.europa.eu/bna/c_60182062": "Edifícios",
+    "http://data.europa.eu/bna/c_fbd2fc3f": "Parcelas de referência",
+    "http://data.europa.eu/bna/c_6a3f6896": "Parcelas cadastrais",
+
+    # =========================================================
+    # NT1 - Meteorológicas
+    # =========================================================
+    "http://data.europa.eu/bna/c_d13a4420": "Dados de radar",
+    "http://data.europa.eu/bna/c_be47b010": "Alertas meteorológicos",
+    "http://data.europa.eu/bna/c_3af3368c": "Dados de observações medidos por estações meteorológicas",
+    "http://data.europa.eu/bna/c_13e3cf16": "Dados do modelo de previsão meteorológica numérica",
+    "http://data.europa.eu/bna/c_36807466": "Dados climáticos: observações validadas",
+
+    # =========================================================
+    # NT1 - Empresas e propriedade de empresas
+    # =========================================================
+    "http://data.europa.eu/bna/c_56a1bf47": "Informações de base sobre as empresas: principais atributos",
+    "http://data.europa.eu/bna/c_8f0fac04": "Documentos e contas das empresas",
+
+    # =========================================================
+    # NT2 - Mobilidade / Vias navegáveis interiores
+    # =========================================================
+    "http://data.europa.eu/bna/c_25f43866": "Taxas de utilização das infraestruturas da via navegável",
+    "http://data.europa.eu/bna/c_e50004c6": "Estado dos rios, canais, eclusas e pontes",
+    "http://data.europa.eu/bna/c_664c9e5a": "Delimitações da via/canal navegável",
+    "http://data.europa.eu/bna/c_1226dc1a": "Margem da via navegável ao nível médio da água",
+    "http://data.europa.eu/bna/c_b24028d7": "Ajudas à navegação oficiais (por exemplo, boias, balizas, luzes, sinalização)",
+    "http://data.europa.eu/bna/c_f76b01e6": "Características do canal navegável",
+    "http://data.europa.eu/bna/c_9cbe4435": "Lista das ajudas à navegação e sinais de trânsito",
+    "http://data.europa.eu/bna/c_66b946cb": "Alteração a curto prazo de serviço de eclusas e pontes",
+    "http://data.europa.eu/bna/c_fa2a1c3a": "Obstruções prolongadas no canal navegável e fiabilidade",
+    "http://data.europa.eu/bna/c_03ba8d92": "Horário normal de serviço de eclusas e pontes",
+    "http://data.europa.eu/bna/c_407951ff": "Localização dos portos e dos terminais de transbordo",
+    "http://data.europa.eu/bna/c_1e787364": "Dados de referência dos fluviómetros de interesse para a navegação",
+    "http://data.europa.eu/bna/c_883d0205": "Contornos de eclusas e barragens",
+    "http://data.europa.eu/bna/c_fef208ab": "Curvas isobatimétricas do canal navegável",
+    "http://data.europa.eu/bna/c_c19af83a": "Eixo fluvial, com indicações quilométricas",
+    "http://data.europa.eu/bna/c_7e19ef26": "Outras limitações físicas da via navegável",
+    "http://data.europa.eu/bna/c_e5f69a04": "Níveis da água atuais e previsíveis nos fluviómetros",
+    "http://data.europa.eu/bna/c_b121e2f6": "Obstruções temporárias no canal navegável",
+    "http://data.europa.eu/bna/c_298ffb73": "Ligações aos ficheiros xml externos, com indicação dos horários de funcionamento das estruturas que condicionam o tráfego",
+    "http://data.europa.eu/bna/c_99bc517f": "Perigos isolados submersos e à superfície no canal/via navegável",
+    "http://data.europa.eu/bna/c_2037ada4": "Regras e recomendações de navegação",
+    "http://data.europa.eu/bna/c_3e8e3bf7": "Localização e características dos portos e dos terminais de transbordo",
+    "http://data.europa.eu/bna/c_593bc53d": "Alteração a curto prazo das ajudas à navegação",
+    "http://data.europa.eu/bna/c_f6886b00": "Restrições por motivo de cheia ou presença de gelo",
+    "http://data.europa.eu/bna/c_bc8941d9": "Construção nas margens",
 }
+
+
+
+
+
 HVD_LEGISLATION = "http://data.europa.eu/eli/reg_impl/2023/138/oj"
 
 # Alternative spellings a dataset may legitimately carry for the same category. Recognised
