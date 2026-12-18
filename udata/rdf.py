@@ -265,7 +265,7 @@ EU_HVD_CATEGORIES = {
     "http://data.europa.eu/bna/c_3e8e3bf7": "Localização e características dos portos e dos terminais de transbordo",
     "http://data.europa.eu/bna/c_593bc53d": "Alteração a curto prazo das ajudas à navegação",
     "http://data.europa.eu/bna/c_f6886b00": "Restrições por motivo de cheia ou presença de gelo",
-    "http://data.europa.eu/bna/c_bc8941d9": "Construção nas margens",
+    "http://data.europa.eu/bna/c_bc8941d9": "Construção nas margens"
 }
 HVD_LEGISLATION = "http://data.europa.eu/eli/reg_impl/2023/138/oj"
 
